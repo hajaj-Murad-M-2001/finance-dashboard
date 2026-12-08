@@ -66,9 +66,15 @@ class ReportController extends Controller
             ->orderByDesc('total')
             ->get();
 
-        return response()->json([
+               return response()->json([
             'month' => $month,
-            'data' => $rows,
+            'data' => $rows->map(fn ($row) => [
+                'id' => $row->id,
+                'name' => $row->name,
+                'type' => $row->type,
+                'total' => number_format((float) $row->total, 2, '.', ''),
+                'transactions_count' => (int) $row->transactions_count,
+            ]),
         ]);
     }
 }
