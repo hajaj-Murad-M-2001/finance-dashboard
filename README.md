@@ -50,3 +50,7 @@ All requests need `Accept: application/json`. Protected routes need `Authorizati
 ```bash
 php artisan test
 ```
+## Database Schema
+
+![ERD](docs/erd.png)
+
