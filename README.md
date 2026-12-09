@@ -52,5 +52,5 @@ php artisan test
 ```
 ## Database Schema
 
-![ERD](docs/erd.png)
+![ERD](docs/erd.jpg)
 
